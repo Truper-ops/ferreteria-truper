@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ferretería Truper</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:#ff6a00;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#333;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+    background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url('https://images.unsplash.com/photo-1504307651254-35680f356dfd');
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+.hero h2{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.hero p{
+    font-size:20px;
+}
+
+.productos{
+    padding:40px 20px;
+}
+
+.productos h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:10px;
+}
+
+.card p{
+    padding:0 10px 15px;
+}
+
+.nosotros{
+    background:white;
+    padding:40px;
+    text-align:center;
+}
+
+.contacto{
+    padding:40px;
+    text-align:center;
+}
+
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Refaccionaria Equipos Y Refaciones La Union</h1>
+    <p>Herramientas de calidad para profesionales y hogar</p>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#productos">Productos</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<section class="hero" id="inicio">
+    <h2>Las Mejores Herramientas Truper</h2>
+    <p>Calidad, resistencia y garantía.</p>
+</section>
+
+<section class="productos" id="productos">
+    <h2>Nuestros Productos</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="https://www.toolferreterias.com/collections/martillos">
+            <h3>Martillos</h3>
+            <p>Martillos profesionales para todo tipo de trabajo.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://depositphotos.com/mx/photos/taladro.html">
+            <h3>Taladros</h3>
+            <p>Potencia y precisión para tus proyectos.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://cdn-icons-png.flaticon.com/512/2983/2983797.png">
+            <h3>Llaves</h3>
+            <p>Gran variedad de llaves y herramientas mecánicas.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="nosotros" id="nosotros">
+    <h2>Sobre Nosotros</h2>
+    <p>
+        Somos una tienda especializada en herramientas Truper,
+        Contamos con todo tipo de cintas y tamaño
+        ofreciendo productos de calidad para baños,
+        Vendemos climas y ventiladores y mantenimiento  .
+        Maquinaria Industrial refacciones desbrozadoda tambien
+        manejamos los carbones y gases para enfriamiento equipos
+        de refrigeracion.
+    </p>
+</section>
+
+<section class="contacto" id="contacto">
+    <h2>Contacto</h2>
+    <p>📞 Teléfono: 783-117-8258</p>
+    <p>📞 Teléfono: 783-151-3964</p>
+    <p>📍 Dirección: CALLE NACIONAL #64 SANTIAGO DE LA PEÑA, TUXPAN VERACRUZ</p>
+    <p>ⓕFacebook LA UNION SHOP online</p>
+    <p>Correo De Contacto O Cualquier Sugerencia: refacciones.launion@gmail.com</p>
+
+    <p>📧 </p>
+</section>
+
+<footer>
+    <p>© 2026 Ferretería Truper - Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>

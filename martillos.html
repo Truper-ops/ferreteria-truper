@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Martillos</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#f4f4f4;
+}
+
+header{
+background:#ff6a00;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+a{
+text-decoration:none;
+}
+
+.contenedor{
+width:90%;
+margin:auto;
+padding:30px;
+}
+
+.grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+
+}
+
+.card{
+
+background:white;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,.2);
+overflow:hidden;
+
+}
+
+.card img{
+
+width:100%;
+height:220px;
+object-fit:cover;
+
+}
+
+.card h3{
+
+padding:10px;
+
+}
+
+.card p{
+
+padding:10px;
+
+}
+
+.precio{
+
+font-size:25px;
+color:#ff6a00;
+font-weight:bold;
+
+}
+
+button{
+
+margin:15px;
+padding:10px;
+background:#ff6a00;
+color:white;
+border:none;
+cursor:pointer;
+width:90%;
+font-size:18px;
+border-radius:5px;
+
+}
+
+button:hover{
+
+background:#e65c00;
+
+}
+
+.volver{
+
+display:inline-block;
+margin:20px;
+background:#333;
+padding:10px 20px;
+color:white;
+border-radius:5px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Martillos Truper</h1>
+
+</header>
+
+<a href="index.html" class="volver">⬅ Volver al Inicio</a>
+
+<div class="contenedor">
+
+<div class="grid">
+
+<div class="card">
+
+<img src="imagenes/martillo1.jpg">
+
+<h3>Martillo de Uña 16 oz</h3>
+
+<p>Ideal para carpintería.</p>
+
+<p class="precio">$250</p>
+
+<button>Comprar</button>
+
+</div>
+
+<div class="card">
+
+<img src="imagenes/martillo2.jpg">
+
+<h3>Martillo de Bola</h3>
+
+<p>Uso mecánico profesional.</p>
+
+<p class="precio">$320</p>
+
+<button>Comprar</button>
+
+</div>
+
+<div class="card">
+
+<img src="imagenes/martillo3.jpg">
+
+<h3>Marro 4 lb</h3>
+
+<p>Alta resistencia.</p>
+
+<p class="precio">$540</p>
+
+<button>Comprar</button>
+
+</div>
+
+<div class="card">
+
+<img src="imagenes/martillo4.jpg">
+
+<h3>Martillo Antirrebote</h3>
+
+<p>Golpes de precisión.</p>
+
+<p class="precio">$610</p>
+
+<button>Comprar</button>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
